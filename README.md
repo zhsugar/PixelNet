@@ -4,7 +4,7 @@ PixelNet 是一个基于 Android 的图像处理/分类应用，集成了 NCNN �
 
 ## 项目演示
 
-![DetecSee 演示视频]()
+![DetecSee 演示视频](https://github.com/user-attachments/assets/c0e7e828-c4da-43fc-b28d-f56b72e8ed87)
 
 ## 目录结构
 
